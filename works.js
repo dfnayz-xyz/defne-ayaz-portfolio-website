@@ -7,6 +7,9 @@ const IMG_BASE = "https://freight.cargo.site/";
 const USE_LOCAL = false;
 
 const WORKS = [
+  { slug:"pilleater-show", title:"Pilleater Show", year:2026, ctx:"Meanwhile Getting Meaner",
+    text:"Visual identity for the Safe Sleazy show at Alphaville, Brooklyn, on January 9th, presented by Meanwhile Getting Meaner. Thank you Joe Nally.", made:"", medium:"screen",
+    cover:"", media:[] },
   { slug:"silicon-stanford", title:"SILICON Stanford", year:2026, ctx:"Stanford University",
     text:"Visual identity for SILICON, the Stanford initiative on language inclusion and conservation in old and new media, carried across event posters, social media, interview features, speaker portraits, business cards and partner lockups.", made:"Identity system: posters, social media, portraits, stationery", medium:"screen",
     cover:"w/1000/q/75/i/J3200289598724638754725219406779/Logotype.png", media:[] },
@@ -183,6 +186,7 @@ const AWARDS = [
 
 // Projects with files in your own folder: these replace the Cargo images, in your folder's order (1 = cover).
 const LOCAL_MEDIA = {
+ "pilleater-show": ["1.mp4"],
  "so-short": [
   "1.mp4",
   "2.jpg",
@@ -287,6 +291,7 @@ const EVEN = ["time-capsule-posters", "generational-cursive"];
 const THUMBS = { "twenty-love-poems": "img/twenty-love-poems/6.mp4" };
 // Links, as on the Cargo site
 const LINKS = {
+  "pilleater-show": [["Meanwhile Getting Meaner","https://meanwhilegettingmeaner.com/"]],
   "generational-cursive": [["Meanwhile Getting Meaner","https://meanwhilegettingmeaner.com/"]],
   "silicon-stanford": [["silicon.stanford.edu","https://silicon.stanford.edu/"],["Instagram","https://www.instagram.com/stanfordsilicon"]],
   "so-short": [["Meanwhile Getting Meaner","https://meanwhilegettingmeaner.com/"],["Noah Grossman","https://www.instagram.com/noahgrossmantrial/"]],
@@ -322,6 +327,7 @@ const INK = {
   teal:"#00838a", silver:"#b9b9b5", gold:"#ac936e", warm:"#d9d3c7", black:"#1a1a1a"
 };
 const PRINT = {
+  "pilleater-show":                   ["#dfe4ef","#b8862e","#000"],
   "silicon-stanford":                 ["#141414","#f65530","#fff"],
   "so-short":                         ["pink","purple","#000"],
   "last-shot":                        ["#f0d3e1","#a93577","#000"],
