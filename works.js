@@ -8,7 +8,7 @@ const USE_LOCAL = false;
 
 const WORKS = [
   { slug:"pilleater-show", title:"Pilleater Show", year:2026, ctx:"Meanwhile Getting Meaner",
-    text:"Visual identity for the Safe Sleazy show at Alphaville, Brooklyn, on January 9th, presented by Meanwhile Getting Meaner. Thank you Joe Nally.", made:"", medium:"screen",
+    text:"Visual identity for the Safe Sleazy show at Alphaville, Brooklyn, on January 9th, presented by Meanwhile Getting Meaner. Thank you Joe Nally.", made:"After Effects, InDesign, Illustrator", medium:"screen",
     cover:"", media:[] },
   { slug:"silicon-stanford", title:"SILICON Stanford", year:2026, ctx:"Stanford University",
     text:"Visual identity for SILICON, the Stanford initiative on language inclusion and conservation in old and new media, carried across event posters, social media, interview features, speaker portraits, business cards and partner lockups.", made:"Identity system: posters, social media, portraits, stationery", medium:"screen",
