@@ -103,6 +103,7 @@ const panelHTML = (w, l) => {
         <dl>
           ${w.ctx ? `<dt>For</dt><dd>${clientHTML(w)}</dd>` : ""}
           <dt>Year</dt><dd>${w.year}</dd>
+          ${w.tags.length ? `<dt>Work</dt><dd>${esc(w.tags.join(", "))}</dd>` : ""}
           ${w.links.length ? `<dt>Links</dt><dd>${linksHTML(w)}</dd>` : ""}
         </dl>
         <a class="more" href="#${w.slug}">{more}</a>
@@ -141,6 +142,7 @@ const renderProject = w => {
           ${w.ctx ? `<dt>For</dt><dd>${clientHTML(w)}</dd>` : ""}
           ${w.made ? `<dt>Made</dt><dd>${esc(w.made)}</dd>` : ""}
           <dt>Year</dt><dd>${w.year}</dd>
+          ${w.tags.length ? `<dt>Work</dt><dd>${esc(w.tags.join(", "))}</dd>` : ""}
           ${w.links.length ? `<dt>Links</dt><dd>${linksHTML(w)}</dd>` : ""}
         </dl>
       </aside>
@@ -288,6 +290,8 @@ if (fine) {
 $("#awards").innerHTML = AWARDS.map(([a, y], i) =>
   `<li style="--k:${INKS[(i * 5 + 2) % INKS.length]}"><span>${esc(a)}</span><span>${y}</span><span class="tab"></span></li>`).join("");
 
+$("#services") && document.querySelectorAll("#services li").forEach((li, i) => li.style.setProperty("--k", INKS[(i * 3 + 4) % INKS.length]));
+
 /* scale 1–3, starts on 3, remembered per viewer */
 { let s = "3"; try { s = localStorage.getItem("dfn-scale") || "3"; } catch (e) {}
   if (!["1", "2", "3"].includes(s)) s = "3";
@@ -309,6 +313,7 @@ $("#awards").innerHTML = AWARDS.map(([a, y], i) =>
 
 /* ---------- routing: #works, #updates, #info, or a project slug (its own page) ---------- */
 const views = ["works", "updates", "info", "project"];
+const HOME_TITLE = document.title;
 const route = () => {
   const h = location.hash.slice(1);
   if (h === "top") return;
@@ -317,7 +322,7 @@ const route = () => {
   views.forEach(x => $("#v-" + x).hidden = x !== v);
   const navV = v === "project" ? "works" : v;
   document.querySelectorAll(".nav nav a").forEach(a => a.dataset.v === navV ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-  document.title = w ? `${w.title} — defne ayaz` : v === "works" ? "defne ayaz" : `${v} — defne ayaz`;
+  document.title = w ? `${w.title}: ${w.tags.slice(0, 2).join(", ")} — Defne Ayaz` : v === "works" ? HOME_TITLE : `${v[0].toUpperCase() + v.slice(1)} — Defne Ayaz, graphic designer`;
   peekOff();
   if (w) { renderProject(w); state.open = w.slug; render(); scrollTo({ top: 0 }); }
   else if (v === "works" && state.open) requestAnimationFrame(() => $("#w-" + state.open)?.scrollIntoView({ block: "start" }));

@@ -309,10 +309,33 @@ const LINKS = {
   "hooked": [["Meanwhile Getting Meaner","https://meanwhilegettingmeaner.com/"],["Event","https://www.instagram.com/p/DbT8TKdxm1E/"],["Noah Grossman","https://www.instagram.com/noahgrossmantrial/"]],
   "java-mixtape": [["Kenopro79","https://www.instagram.com/kenopro79/"],["Bandcamp","https://enpitsu.bandcamp.com/album/java-mixtape-what-was-awesome"]]
 };
+// What each project is, in the words people search with. Shown on project pages and in the
+// crawlable copy of the index (run `node seo/build.js` after editing works or tags).
+const TAGS = {
+  "pilleater-show": ["Event identity","Motion graphics","Flyers","Nightlife"],
+  "silicon-stanford": ["Branding","Visual identity","Social media design","Posters","Stationery"],
+  "so-short": ["Event flyers","Motion graphics","Guerrilla marketing","Wheatpasting","Film festival"],
+  "last-shot": ["Event flyers","Riso printing","Guerrilla marketing","Wheatpasting","Los Angeles"],
+  "generational-cursive-panera-bred": ["Event flyers","Motion graphics","Talks","Los Angeles"],
+  "turtle-talk": ["Editorial design","Zines","Nonprofit"],
+  "in-conversation-artifacts": ["Posters","Brochures","Print production","Event"],
+  "hooked": ["Event identity","Motion graphics","Music"],
+  "java-mixtape": ["Album cover","Music"],
+  "time-capsule-posters": ["Posters","Print"],
+  "take-off-your-shoes": ["Editorial design","Publication design","Riso printing"],
+  "egon-schiele-semi-nude": ["Book design","Editorial design"],
+  "ambient-1": ["Album packaging","Vinyl","Music"],
+  "twenty-love-poems": ["Book design","Editorial design"],
+  "caldera-candle": ["Packaging design","Product"],
+  "opposite-posters": ["Posters","Print"],
+  "grotesk": ["Magazine design","Editorial design"],
+  "press-color": ["Album packaging","Vinyl","Music"]
+};
 WORKS.forEach(w => {
   const l = LOCAL_MEDIA[w.slug];
   if (l) { w.cover = `img/${w.slug}/${l[0]}`; w.media = l.slice(1).map(f => `img/${w.slug}/${f}`); }
   w.links = LINKS[w.slug] || [];
+  w.tags = TAGS[w.slug] || [];
   w.thumb = THUMBS[w.slug] || w.cover;
   w.even = EVEN.includes(w.slug);
   w.sections = (SECTIONS[w.slug] || []).map(([t, kind, files]) => [t, kind, files.map(f => `img/${w.slug}/${f}`)]);

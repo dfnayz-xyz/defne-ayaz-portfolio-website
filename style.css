@@ -284,3 +284,8 @@ aside dd{margin:0}
 .ribbon span{margin-right:3em}
 .ribbon.quiet{opacity:.5}
 .ribbon.rs-line{box-shadow:inset 0 1px 0 var(--b),inset 0 -1px 0 var(--b)}
+
+/* services list (Info) */
+.svc{margin-bottom:28px}
+.svc b{font-weight:inherit;text-decoration:underline;text-underline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
