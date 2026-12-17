@@ -186,7 +186,7 @@ const AWARDS = [
 
 // Projects with files in your own folder: these replace the Cargo images, in your folder's order (1 = cover).
 const LOCAL_MEDIA = {
- "pilleater-show": ["1.mp4"],
+ "pilleater-show": ["1.mp4","2.mp4"],
  "so-short": [
   "1.mp4",
   "2.jpg",
