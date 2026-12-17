@@ -4,6 +4,7 @@ Plain HTML/CSS/JS, no build step. Open `index.html` in a browser to view it.
 
 - `works.js`: all the content (works, updates, awards). Edit this to add, remove or reorder projects.
 - `style.css`: the look.
+- `seo/build.js`: after editing `works.js`, run `node seo/build.js`. It rewrites the crawlable project list in `index.html`, `llms.txt` and `sitemap.xml` so Google and AI tools see the new work. Each project's search tags live in `TAGS` in `works.js`.
 - `app.js`: index/images toggle, sorting, category filters, hover previews, open rows, clock, routing.
 
 ## Your images and videos
