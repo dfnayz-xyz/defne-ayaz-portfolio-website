@@ -129,7 +129,8 @@ const WORKS = [
     text:"Posters on opposites: ancient sculptural motifs merged with ASCII art, digital against analog, old against new. Classical imagery transformed by computational means sets historical permanence against the ephemeral nature of digital media.", made:"Poster series, print", medium:"press",
     cover:"https://sva.design/image/project/uploads/upload-54289-oppposites3.jpg",
     media:["https://sva.design/image/project/uploads/upload-54291-oppposites1.jpg",
-      "https://sva.design/image/project/uploads/upload-54290-oppposites2.jpg"] },
+      "https://sva.design/image/project/uploads/upload-54290-oppposites2.jpg",
+      "img/updates/14.mp4"] },
   { slug:"grotesk", title:"Grotesk", year:2025, ctx:"Instructor: Robert Best",
     text:"A magazine about absurdity culture and elevated aesthetics.", made:"Magazine", medium:"press",
     cover:"w/500/q/75/i/E3077277594612662924291730183099/upload-51649-115.jpg",
@@ -151,24 +152,24 @@ const WORKS = [
 
 // Updates: [title, kind, year, media, link, text]. Newest first.
 const UPDATES = [
-  ["so short: posters wheatpasted, east broadway","flyer",2026,"w/1500/q/75/i/Q3200165292775600636666027316155/709A1FE9-9FD2-468E-B8DB-4FED1F1E37E9.JPG","https://www.instagram.com/p/Dc1MRMphU57/"],
-  ["last shot: posters wheatpasted, echo park","flyer",2026,"w/1500/q/75/i/K3117296245507388089579090088891/DSC05123.JPG","https://www.instagram.com/p/Dc1MRMphU57/"],
-  ["deepfakes of culture: evolution of tech and consumer aesthetics #1","presentation",2026,"w/1500/q/75/i/V3083719367427034754138750456763/Defne-Ayaz_GVC-Presentation_8.13.jpg","https://drive.google.com/file/d/1_GPXO31TA55-X0Jt17P1JpvA6APRVugH/view?usp=sharing"],
-  ["turtle talk research #1","document",2026,"w/1000/q/75/i/A3080561896277394746078889120699/ScreenRecording2026-07-02at3.04.21PM-ezgif.com-video-to-gif-converter.gif","https://docs.google.com/document/d/1ZYEAMVcv7pjar_tcAYjMoZlQylQY47lKi5k3tl4VxMg/edit?usp=sharing"],
-  ["in conversation: artifacts #0","poster",2026,"w/1500/q/75/i/A3080977326970516717205567968187/IMG_3043.jpg"],
-  ["in conversation: artifacts #1","event",2026,"w/1500/q/75/i/Q3080975687387009957753201234875/DSC01202.jpg"],
-  ["in conversation: artifacts #2","event",2026,"w/1500/q/75/i/P3080976290872242329161182352315/DSC01232.jpg"],
-  ["sva career fair #1","table",2026,"w/1500/q/75/i/P3081064371326629425287425561531/IMG_0074.jpg"],
-  ["riso printing: t.o.y.s #1","editorial",2026,"w/1500/q/75/i/C3080978345802638652257813271483/IMG_7121.jpg"],
-  ["riso printing: t.o.y.s #2","editorial",2026,"w/1500/q/75/i/L3080979285037059909253343351739/Untitled-13.jpg"],
-  ["new orleans #1","video art",2026,"w/1000/q/75/i/X3080988656905386557391041860539/bagbagbagnola2-ezgif.com-video-to-gif-converter.gif","https://www.instagram.com/reel/Db4XCOjqHa6/"],
-  ["untitled #2","video art",2025,"m/L3073007491639721410877229765563/pes-et.mp4"],
-  ["critoris #3","editorial",2025,"w/1500/q/75/i/X2979195699557779373426642654139/img20240318_23070300.jpeg","https://archive.org/details/critoris-week-3_202606"],
-  ["critoris #1","editorial",2025,"w/1500/q/75/i/B2979286091407645649433412899771/IMG_9860.jpg","https://archive.org/details/critoris-week-1-copy"],
-  ["opposite posters","poster series",2025,"w/500/q/75/i/V3080983928728179304527319405499/IMG_9267-ezgif.com-video-to-gif-converter.gif","https://sva.design/projects/20444/opposite-posters/"],
-  ["decore","3D printed keychain",2024,"w/1500/q/75/i/Q2979279401253185460895490118587/IMG_1335.jpg","","A collection of apparel made from script typefaces. Instructor: Peter Ahlberg."],
-  ["taycan #1","moving image",2024,"w/1000/q/75/i/V3080680441142237947981725569979/3e6ee240-66bf-40a0-a06e-4bc8495fe9cf.jpg","https://www.instagram.com/put_out_istanbul/"],
-  ["lucky 7 matchboxes","packaging design",2024,"w/1000/q/75/i/B2979195985795907165177755079611/IMG_0993.jpg"]
+  ["so short: posters wheatpasted, east broadway","flyer",2026,"img/updates/00.jpg","https://www.instagram.com/p/Dc1MRMphU57/"],
+  ["last shot: posters wheatpasted, echo park","flyer",2026,"img/updates/01.jpg","https://www.instagram.com/p/Dc1MRMphU57/"],
+  ["deepfakes of culture: evolution of tech and consumer aesthetics #1","presentation",2026,"img/updates/02.jpg","https://drive.google.com/file/d/1_GPXO31TA55-X0Jt17P1JpvA6APRVugH/view?usp=sharing"],
+  ["turtle talk research #1","document",2026,"img/updates/03.mp4","https://docs.google.com/document/d/1ZYEAMVcv7pjar_tcAYjMoZlQylQY47lKi5k3tl4VxMg/edit?usp=sharing"],
+  ["in conversation: artifacts #0","poster",2026,"img/updates/04.jpg"],
+  ["in conversation: artifacts #1","event",2026,"img/updates/05.jpg"],
+  ["in conversation: artifacts #2","event",2026,"img/updates/06.jpg"],
+  ["sva career fair #1","table",2026,"img/updates/07.jpg"],
+  ["riso printing: t.o.y.s #1","editorial",2026,"img/updates/08.jpg"],
+  ["riso printing: t.o.y.s #2","editorial",2026,"img/updates/09.jpg"],
+  ["new orleans #1","video art",2026,"img/updates/10.mp4","https://www.instagram.com/reel/Db4XCOjqHa6/"],
+  ["untitled #2","video art",2025,"img/updates/11.mp4"],
+  ["critoris #3","editorial",2025,"img/updates/12.jpg","https://archive.org/details/critoris-week-3_202606"],
+  ["critoris #1","editorial",2025,"img/updates/13.jpg","https://archive.org/details/critoris-week-1-copy"],
+  ["opposite posters","poster series",2025,"img/updates/14.mp4","https://sva.design/projects/20444/opposite-posters/"],
+  ["decore","3D printed keychain",2024,"img/updates/15.jpg","","A collection of apparel made from script typefaces. Instructor: Peter Ahlberg."],
+  ["taycan #1","moving image",2024,"img/updates/16.jpg","https://www.instagram.com/put_out_istanbul/"],
+  ["lucky 7 matchboxes","packaging design",2024,"img/updates/17.jpg"]
 ];
 // each update entry is printed in its own pair of inks
 const UPDATE_PRINT = [["silver","orange"],["pink","purple"],["mint","orange"],["flgreen","black"],["cornflower","red"],["purple","lime"],
@@ -186,6 +187,12 @@ const AWARDS = [
 
 // Projects with files in your own folder: these replace the Cargo images, in your folder's order (1 = cover).
 const LOCAL_MEDIA = {
+ "generational-cursive-panera-bred": ["00.mp4", "01.jpg", "02.jpg", "03.jpg"],
+ "turtle-talk": ["00.mp4", "01.jpg", "02.jpg", "03.jpg", "04.mp4", "05.mp4"],
+ "java-mixtape": ["00.jpg", "01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg", "06.jpg"],
+ "take-off-your-shoes": ["01.jpg", "02.jpg", "03.jpg", "04.jpg", "05.jpg", "06.jpg", "07.jpg", "08.jpg", "09.jpg", "10.jpg", "11.jpg", "12.jpg", "13.jpg", "14.jpg", "15.jpg", "16.mp4"],
+ "ambient-1": ["00.mp4", "01.mp4", "02.mp4", "03.mp4", "04.mp4", "05.mp4"],
+ "caldera-candle": ["9323.jpg", "w01.jpg", "w02.jpg", "w03.jpg", "w04.jpg"],
  "pilleater-show": ["2.mp4","9.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg","8.jpg"],
  "so-short": [
   "1.mp4",
@@ -372,3 +379,16 @@ const PRINT = {
 };
 // a value can be an ink name from the set above, or a colour sampled straight from the project
 WORKS.forEach(w => { const p = PRINT[w.slug] || ["silver","black","#000"]; w.a = INK[p[0]] || p[0]; w.b = INK[p[1]] || p[1]; w.t = p[2]; });
+
+
+// ---------------------------------------------------------------------------
+// WORLD: which part of the body each project lives in. Move a slug to move the project.
+const ROOMS = [
+  { id:"feet",   name:"Feet",   color:"#ff2d2d", object:"shoes",  works:["take-off-your-shoes","turtle-talk","caldera-candle"] },
+  { id:"hips",   name:"Hips",   color:"#ff7a00", object:"bean",   works:["java-mixtape","so-short","egon-schiele-semi-nude"] },
+  { id:"belly",  name:"Belly",  color:"#ffdc00", object:"spiral", works:["generational-cursive-panera-bred","last-shot","press-color"] },
+  { id:"heart",  name:"Heart",  color:"#1fd15a", object:"poems",  works:["twenty-love-poems","in-conversation-artifacts"] },
+  { id:"throat", name:"Throat", color:"#1fa8ff", object:"disc",   works:["ambient-1","silicon-stanford"] },
+  { id:"eye",    name:"Eye",    color:"#3b35e0", object:"eyes",   works:["time-capsule-posters","pilleater-show","opposite-posters"] },
+  { id:"crown",  name:"Crown",  color:"#b14bff", object:"fish",   works:["hooked","grotesk"] }
+];

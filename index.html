@@ -83,46 +83,45 @@
   ]
 }
 </script>
-<link rel="icon" href="https://freight.cargo.site/t/original/i/E3083880052163167146657265357755/favicon-100.ico">
-<link rel="stylesheet" href="style.css?v=202612211316">
+<link rel="icon" href="world/icon.svg" type="image/svg+xml">
+<link rel="preload" href="world/modak.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="rot">
-    <a class="name" href="#works">Defne Ayaz</a>
-    <span aria-hidden="true">⮕</span>
-    <nav>
-      <a href="#updates" data-v="updates">Updates</a>
-      <a href="#works" data-v="works">Works</a>
-      <a href="#info" data-v="info">Info</a>
-    </nav>
-    <span class="scale" role="group" aria-label="Text scale"><button data-s="1">1</button><button data-s="2">2</button><button data-s="3">3</button></span>
-    <span class="clock" id="clock">New York · Los Angeles</span>
-  </div>
+<header class="top">
+  <a class="home" href="#home">Defne Ayaz</a>
+  <a class="adult" href="#index">I am a parent</a>
 </header>
 
-<main>
-  <!-- WORKS: the index; each row opens its own panel -->
-  <section id="v-works" class="view">
-    <div class="hi" id="hi">
-      <p><span class="hi-name">Defne Ayaz</span> is a graphic designer in New York and Los Angeles, working across visual identity, publishing and contemporary culture. Available for branding, editorial design, motion, flyers, guerrilla campaigns and web design.</p>
-      <p class="hi-links">
-        <a href="Defne_Ayaz_CV.pdf" target="_blank" rel="noopener">CV</a>
-        <a href="https://www.linkedin.com/in/defne-ayaz-038974258/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.are.na/defne-ayaz/channels" target="_blank" rel="noopener">Are.na</a>
-        <a href="mailto:info@defneayaz.com">info@defneayaz.com</a>
-      </p>
-    </div>
-    <nav class="bar" id="bar" aria-label="Projects"></nav>
-    <div class="ihead">
-      <button data-sort="no">No.</button>
-      <button data-sort="title">Title</button>
-      <span class="x">For</span>
-      <button data-sort="year" class="y">Year</button>
-      <span></span>
-    </div>
-    <ol class="list" id="rows"><!-- SEO-ROWS -->
+<main id="main" tabindex="-1">
+
+  <!-- HOME: seven objects, one body, and the aura around it. Drawn by world.js -->
+  <section id="v-home" class="view">
+    <canvas id="aura" aria-hidden="true"></canvas>
+    <h1 class="name"><span>Defne</span> <span>Ayaz</span></h1>
+    <div id="body"></div>
+  </section>
+
+  <!-- ONE ROOM: drawn by rooms.js -->
+  <section id="v-room" class="view" hidden></section>
+
+  <!-- ONE PROJECT -->
+  <article id="v-project" class="view" hidden></article>
+
+  <!-- THE PLAIN LIST, for parents, clients and search engines -->
+  <section id="v-index" class="view" hidden>
+    <p class="bio">Defne Ayaz is a graphic designer in New York and Los Angeles, working across visual identity, publishing and contemporary culture. She graduated from the School of Visual Arts in 2026 with a BFA in Design.</p>
+    <p class="contact">
+      <a href="mailto:info@defneayaz.com">info@defneayaz.com</a>
+      <a href="tel:+19172576413">917.257.6413</a>
+      <a href="Defne_Ayaz_CV.pdf" target="_blank" rel="noopener">CV</a>
+      <a href="https://www.linkedin.com/in/defne-ayaz-038974258/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://sva.design/search/?q=defne+ayaz" target="_blank" rel="noopener">sva.design</a>
+      <a href="https://www.are.na/defne-ayaz/channels" target="_blank" rel="noopener">Are.na</a>
+    </p>
+    <h2>Works</h2>
+    <ol id="rows"><!-- SEO-ROWS -->
     <li style="--a:#dfe4ef;--b:#b8862e;--t:#000;--t2:#fff" id="w-pilleater-show">
       <a class="row" href="#pilleater-show">
         <span class="no">18</span>
@@ -304,53 +303,37 @@
       <p class="sr">Album packaging for Lizzy Mercier Descloux’s Press Color, first released in 1979. Work: Album packaging, Vinyl, Music. Made with: LP sleeve and label.</p>
     </li>
     <!-- /SEO-ROWS --></ol>
-  </section>
-
-  <!-- ONE PROJECT: reached through {more} -->
-  <article id="v-project" class="view project" hidden></article>
-
-  <!-- UPDATES: a feed of entries, each printed in its own inks -->
-  <section id="v-updates" class="view updates" hidden></section>
-
-  <!-- INFO -->
-  <section id="v-info" class="view info" hidden>
-    <div class="box">
-      <div class="cols">
-        <div>
-          <p class="bio">Defne Ayaz is a graphic designer whose practice focuses mainly on the intersection of visual identity, publishing and its relationship to contemporary culture. She graduated from the School of Visual Arts in 2026 with a BFA in Design.</p>
-          <p class="sm">For inquiries or a PDF portfolio, please write.</p>
-          <p class="contact">
-            <a class="blk rnd" href="mailto:info@defneayaz.com">info@defneayaz.com</a>
-            <a class="blk rnd" href="tel:+19172576413">917.257.6413</a>
-            <span class="blk rnd">New York &amp; Los Angeles</span>
-          </p>
-          <p class="links"><a href="Defne_Ayaz_CV.pdf" target="_blank" rel="noopener">CV</a> <a href="https://www.linkedin.com/in/defne-ayaz-038974258/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://sva.design/search/?q=defne+ayaz" target="_blank" rel="noopener">sva.design</a> <a href="https://www.are.na/defne-ayaz/channels" target="_blank" rel="noopener">Are.na</a></p>
-        </div>
-        <div>
-          <h2>Services</h2>
-          <p class="sm">Freelance and studio projects in New York, Los Angeles and remotely.</p>
-          <ol class="awards svc" id="services">
-            <li><span><b>Branding &amp; visual identity</b>: logotypes, identity systems, social media and stationery</span><span></span><span class="tab"></span></li>
-            <li><span><b>Editorial design</b>: books, magazines, zines and publications</span><span></span><span class="tab"></span></li>
-            <li><span><b>Motion graphics</b>: animated flyers, trailers and social content</span><span></span><span class="tab"></span></li>
-            <li><span><b>Flyers &amp; posters</b>: events, nightlife, film and music</span><span></span><span class="tab"></span></li>
-            <li><span><b>Guerrilla marketing</b>: wheatpasting and street campaigns</span><span></span><span class="tab"></span></li>
-            <li><span><b>Web design</b>: portfolio, publication and brand sites, designed and built</span><span></span><span class="tab"></span></li>
-            <li><span><b>Print &amp; packaging</b>: Riso, album and vinyl packaging, product packaging</span><span></span><span class="tab"></span></li>
-          </ol>
-          <h2 class="aw-h">Awards &amp; recognition</h2>
-          <ol class="awards" id="awards"></ol>
-        </div>
-      </div>
+    <h2>Updates</h2>
+    <ul id="updates"></ul>
+    <div class="cols">
+      <div><h2>Services</h2>
+      <ol class="awards svc" id="services">
+            <li><span><b>Branding &amp; visual identity</b>: logotypes, identity systems, social media and stationery</span></li>
+            <li><span><b>Editorial design</b>: books, magazines, zines and publications</span></li>
+            <li><span><b>Motion graphics</b>: animated flyers, trailers and social content</span></li>
+            <li><span><b>Flyers &amp; posters</b>: events, nightlife, film and music</span></li>
+            <li><span><b>Guerrilla marketing</b>: wheatpasting and street campaigns</span></li>
+            <li><span><b>Web design</b>: portfolio, publication and brand sites, designed and built</span></li>
+            <li><span><b>Print &amp; packaging</b>: Riso, album and vinyl packaging, product packaging</span></li>
+          </ol></div>
+      <div><h2>Awards</h2>
+      <ol class="awards" id="awards"></ol></div>
     </div>
   </section>
 </main>
 
+<!-- The rainbow: one arc per room, filled in once you have been there -->
+<nav id="bow" aria-label="Rooms"></nav>
+<div id="tip" aria-hidden="true"></div>
+<div id="wipe" aria-hidden="true"></div>
 
+<!-- Splits any picture into its seven colors. At rest the seven add back up to the original. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
 
-<div class="peek" id="peek" aria-hidden="true"></div>
-
-<script src="works.js?v=202612211316"></script>
-<script src="app.js?v=202612211316"></script>
+<script src="works.js"></script>
+<script src="world/fields.js"></script>
+<script src="world/matter.min.js"></script>
+<script src="rooms.js"></script>
+<script src="world.js"></script>
 </body>
 </html>
