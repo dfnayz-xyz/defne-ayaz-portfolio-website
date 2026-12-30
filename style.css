@@ -299,3 +299,4 @@ aside dd{margin:0}
 .panel::before,.project::before{display:none}
 .project{background:#fff;color:#000}
 .more:hover{background:#000;color:#fff}
+.project .arrows{background:#000}
