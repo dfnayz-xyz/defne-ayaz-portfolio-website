@@ -300,3 +300,5 @@ aside dd{margin:0}
 .project{background:#fff;color:#000}
 .more:hover{background:#000;color:#fff}
 .project .arrows{background:#000}
+.row .tab{border-left:0}
+.ihead .y,.row > span.y{padding-right:.4em}
