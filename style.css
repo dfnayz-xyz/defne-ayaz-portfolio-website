@@ -302,3 +302,7 @@ aside dd{margin:0}
 .project .arrows{background:#000}
 .row .tab{border-left:0}
 .ihead .y,.row > span.y{padding-right:.4em}
+/* projects: no ribbons, and one accent per project (its arrow colour, --a) everywhere */
+.project .ribbon{display:none}
+.project .pp-top .cover-sp{min-height:28px;flex:0 0 auto}
+.project *,.panel *{--b:var(--a);--t2:var(--t)}
