@@ -306,3 +306,5 @@ aside dd{margin:0}
 .project .ribbon{display:none}
 .project .pp-top .cover-sp{min-height:28px;flex:0 0 auto}
 .project *,.panel *{--b:var(--a);--t2:var(--t)}
+.project .pp-grid > div{border-left:0}
+.project .pp-grid > div::before{display:none}
