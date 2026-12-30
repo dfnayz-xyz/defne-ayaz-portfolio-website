@@ -289,3 +289,13 @@ aside dd{margin:0}
 .svc{margin-bottom:28px}
 .svc b{font-weight:inherit;text-decoration:underline;text-underline-offset:3px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- white projects: colour stays on the arrows, ribbons, text highlights and the updates page ---------- */
+.row .tab{background:#fff;color:#000;border-left:1px solid #000}
+.row .tab::after{display:none}
+.row:hover .tab,.row[aria-expanded=true] .tab{background:#000;color:#fff}
+.row[aria-expanded=true]{background:#fff;color:#000}
+.panel{background:#fff;color:#000;border-bottom:1px solid #000}
+.panel::before,.project::before{display:none}
+.project{background:#fff;color:#000}
+.more:hover{background:#000;color:#fff}
